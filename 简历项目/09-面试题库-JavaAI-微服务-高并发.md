@@ -3,6 +3,7 @@
 > **用法**：每题三部分——题目、参考答案要点、面试官追问。括号标注 `〔高并发 Q9〕` 表示对齐工作区 `高并发架构研究问题体系-整编版.md` 的对应问题，便于深挖原文。
 > **定位**：面向「Python 学员转 Java AI」的中高阶面试，重点考机制与选型权衡，而非背名词。
 > **Spring Cloud 组件实现级专项**（Nacos / Gateway / OpenFeign / Sentinel / Seata 等原理与配置）：见 `10-面试题库-SpringCloud.md`。
+> **AI 技术栈实现级专项**：Spring AI 见 `12-面试题库-SpringAI.md`；AgentScope Java 见 `13-面试题库-AgentScope.md`；LangChain4j 见 `14-面试题库-LangChain4j.md`；版本与能力基线见 `11-AI框架选型对比与版本核实.md`。
 
 ---
 
